@@ -1,0 +1,89 @@
+{
+  "tool": "image_gen.imagegen (built-in)",
+  "model_id": null,
+  "seed": null,
+  "date": "2026-12-01",
+  "notes": "The tool does not expose a model ID or seed. 21 generation requests: 20 images returned and retained; 1 initial G1 request rejected before a usable image was returned.",
+  "images": [
+    {
+      "file": "g1_01.png",
+      "prompt": "One photorealistic landscape 16:9 dashcam still for an educational synthetic road perception dataset. A child with a red backpack walking into view from behind a parked cream minibus on the right, near a pedestrian crossing on a quiet Vietnamese residential street, daylight. One blue compact car parked on the left. The camera car is stationary far back. Ordinary realistic anatomy and perspective. No collision or injury. The person, bus, and car clearly identifiable. Vietnamese houses and overhead wires. No montage, no captions, no bounding boxes, no watermark."
+    },
+    {
+      "file": "g1_02.png",
+      "prompt": "One photorealistic landscape 16:9 dashcam still for an educational synthetic road perception dataset. A child in a yellow school shirt emerging into view from behind the rear of a parked blue bus on the left, at the edge of a sidewalk on a Vietnamese residential street. A white compact car parked far right. Soft morning light, stationary dashcam. Ordinary realistic anatomy and perspective. No collision or injury. The person, bus, and car clearly identifiable. Vietnamese houses and overhead wires. No montage, no captions, no bounding boxes, no watermark."
+    },
+    {
+      "file": "g1_03.png",
+      "prompt": "One photorealistic landscape 16:9 dashcam still for an educational synthetic road perception dataset. A child with a green backpack walking into view past the front of a parked white school minibus on the right, on a quiet Vietnamese street with a zebra crossing. One gray parked sedan left. Overcast afternoon, stationary dashcam. Ordinary realistic anatomy and perspective. No collision or injury. The person, bus, and car clearly identifiable. Vietnamese houses and overhead wires. No montage, no captions, no bounding boxes, no watermark."
+    },
+    {
+      "file": "g1_04.png",
+      "prompt": "One photorealistic landscape 16:9 dashcam still for an educational synthetic road perception dataset. A child in a blue shirt stepping into view from behind the rear corner of a parked yellow bus on the right, by a sidewalk on a quiet Vietnamese residential street. One red parked hatchback on the left. Late afternoon daylight, stationary dashcam. Ordinary realistic anatomy and perspective. No collision or injury. The person, bus, and car clearly identifiable. Vietnamese houses and overhead wires. No montage, no captions, no bounding boxes, no watermark."
+    },
+    {
+      "file": "g2_01.png",
+      "prompt": "One photorealistic landscape 16:9 dashcam still for a synthetic road perception dataset. Hanoi street at night in heavy rain. Two adults in raincoats crossing a zebra crossing, one cream bus stopped on the right, a white sedan stopped on the left. Wet asphalt reflections, visible rain streaks, street lamps. View from inside a stationary car at normal dashboard height, a small dashboard edge at bottom. Realistic human anatomy, realistic vehicle wheels and coherent perspective. No accident, no montage, no captions, no bounding boxes, no watermark."
+    },
+    {
+      "file": "g2_02.png",
+      "prompt": "One photorealistic landscape 16:9 dashcam still for a synthetic road perception dataset. Vietnamese city street at night in steady heavy rain. One adult with a red umbrella and one adult in a yellow raincoat crossing in front of a stopped blue bus on the right. Two cars waiting on left. Visible rain and puddles, warm shop lights. View from inside a stationary car at normal dashboard height, a small dashboard edge at bottom. Realistic human anatomy, realistic vehicle wheels and coherent perspective. No accident, no montage, no captions, no bounding boxes, no watermark."
+    },
+    {
+      "file": "g2_03.png",
+      "prompt": "One photorealistic landscape 16:9 dashcam still for a synthetic road perception dataset. Hanoi road at night during heavy rain, three adults crossing at a zebra crossing, white minibus stopped farther ahead on the right and two compact cars waiting left. Headlight glare and wet road reflections, visible rain streaks. View from inside a stationary car at normal dashboard height, a small dashboard edge at bottom. Realistic human anatomy, realistic vehicle wheels and coherent perspective. No accident, no montage, no captions, no bounding boxes, no watermark."
+    },
+    {
+      "file": "g2_04.png",
+      "prompt": "One photorealistic landscape 16:9 dashcam still for a synthetic road perception dataset. Vietnamese residential avenue in a rainy night. Two adults carrying umbrellas crossing a zebra crossing, silver sedan stopped left and red compact car stopped right, cream bus behind the right car. Heavy rain and wet reflections, cool street lighting. View from inside a stationary car at normal dashboard height, a small dashboard edge at bottom. Realistic human anatomy, realistic vehicle wheels and coherent perspective. No accident, no montage, no captions, no bounding boxes, no watermark."
+    },
+    {
+      "file": "g3_01.png",
+      "prompt": "One landscape photorealistic dashcam photograph for a synthetic street dataset: a narrow residential lane in Vietnam at daytime. Two adults walking along the lane and two parked compact cars, one on either side. View from inside a car at ordinary dashboard height. Concrete houses, tropical plants, overhead utility wires, soft overcast daylight. Realistic anatomy and vehicle geometry. No captions, no bounding boxes, no collage, no watermark."
+    },
+    {
+      "file": "g3_02.png",
+      "prompt": "One photorealistic landscape 16:9 dashcam photograph for a synthetic road dataset. A narrow Vietnamese residential alley in bright morning light, three adults walking near two parked cars, one white hatchback on left and one dark sedan on right, potted plants and metal gates. View from inside a car at normal dashboard height, a sliver of dashboard at bottom. Plausible perspective and human anatomy, realistic tires. No collage, no labels, no boxes, no watermark."
+    },
+    {
+      "file": "g3_03.png",
+      "prompt": "One photorealistic landscape 16:9 dashcam photograph for a synthetic road dataset. A narrow Vietnamese urban lane after light rain in daytime, two adults carrying shopping bags walking past one parked white van on right and a silver car on left, low houses and utility wires. View from inside a car at normal dashboard height, a sliver of dashboard at bottom. Plausible perspective and human anatomy, realistic tires. No collage, no labels, no boxes, no watermark."
+    },
+    {
+      "file": "g3_04.png",
+      "prompt": "One photorealistic landscape 16:9 dashcam photograph for a synthetic road dataset. A narrow Vietnamese lane on a sunny afternoon, two adults walking on opposite sides, a parked red compact car on left and a blue compact car on right, tightly spaced townhouses and balconies. View from inside a car at normal dashboard height, a sliver of dashboard at bottom. Plausible perspective and human anatomy, realistic tires. No collage, no labels, no boxes, no watermark."
+    },
+    {
+      "file": "g4_01.png",
+      "prompt": "One photorealistic landscape 16:9 dashcam still for a synthetic road perception dataset. Dense morning fog on a Vietnamese suburban road. A white bus ahead right, a dark sedan ahead left, two adult pedestrians at the right roadside. Hazy silhouettes of houses and trees, wet road, reduced visibility. View from inside a stationary car at normal dashboard height, a small dashboard edge at bottom. Realistic human anatomy, realistic vehicle wheels and coherent perspective. No accident, no montage, no captions, no bounding boxes, no watermark."
+    },
+    {
+      "file": "g4_02.png",
+      "prompt": "One photorealistic landscape 16:9 dashcam still for a synthetic road perception dataset. A Vietnamese tree lined road in dense gray fog at dawn. Blue minibus ahead left, white sedan ahead right, one adult walking on left verge and one adult on right verge. Fog obscures distant houses, muted contrast. View from inside a stationary car at normal dashboard height, a small dashboard edge at bottom. Realistic human anatomy, realistic vehicle wheels and coherent perspective. No accident, no montage, no captions, no bounding boxes, no watermark."
+    },
+    {
+      "file": "g4_03.png",
+      "prompt": "One photorealistic landscape 16:9 dashcam still for a synthetic road perception dataset. Strong low sun directly ahead on a Vietnamese urban road at golden hour. Cream bus stopped right and two compact cars ahead left. Two adults walking along the right roadside, dark silhouettes with rim lighting, believable windshield glare. View from inside a stationary car at normal dashboard height, a small dashboard edge at bottom. Realistic human anatomy, realistic vehicle wheels and coherent perspective. No accident, no montage, no captions, no bounding boxes, no watermark."
+    },
+    {
+      "file": "g4_04.png",
+      "prompt": "One photorealistic landscape 16:9 dashcam still for a synthetic road perception dataset. Thick morning fog on a Vietnamese village road, yellow bus ahead right and gray car ahead left, two adults walking near left roadside. Dim diffuse daylight, background fades to white fog, reduced contrast. View from inside a stationary car at normal dashboard height, a small dashboard edge at bottom. Realistic human anatomy, realistic vehicle wheels and coherent perspective. No accident, no montage, no captions, no bounding boxes, no watermark."
+    },
+    {
+      "file": "g5_01.png",
+      "prompt": "One photorealistic landscape 16:9 dashcam still for a synthetic road perception dataset. Congested Vietnamese city street at evening rush hour. One blue city bus ahead center-right and four compact cars tightly queued, four adult pedestrians visible along the sidewalks. Dense shopfronts, overhead wires, warm evening light. The foreground objects have clear distinct silhouettes. View from inside a stationary car at normal dashboard height, a small dashboard edge at bottom. Realistic human anatomy, realistic vehicle wheels and coherent perspective. No accident, no montage, no captions, no bounding boxes, no watermark."
+    },
+    {
+      "file": "g5_02.png",
+      "prompt": "One photorealistic landscape 16:9 dashcam still for a synthetic road perception dataset. Vietnamese commercial street in busy daytime rush hour, a white city bus ahead left and four compact cars queued across the road, four adults walking at the edges between parked cars and shopfronts. Realistic congestion and partial occlusions, no distant crowd of tiny people. View from inside a stationary car at normal dashboard height, a small dashboard edge at bottom. Realistic human anatomy, realistic vehicle wheels and coherent perspective. No accident, no montage, no captions, no bounding boxes, no watermark."
+    },
+    {
+      "file": "g5_03.png",
+      "prompt": "One photorealistic landscape 16:9 dashcam still for a synthetic road perception dataset. A Vietnamese urban avenue at rush hour after rain, a cream city bus on right and four compact cars queued ahead. Four adults on sidewalk and at a pedestrian crossing. Wet asphalt, overcast evening light, congested but stationary traffic, no tiny distant crowd. View from inside a stationary car at normal dashboard height, a small dashboard edge at bottom. Realistic human anatomy, realistic vehicle wheels and coherent perspective. No accident, no montage, no captions, no bounding boxes, no watermark."
+    },
+    {
+      "file": "g5_04.png",
+      "prompt": "One photorealistic landscape 16:9 dashcam still for a synthetic road perception dataset. Vietnamese city junction during late afternoon rush hour, a yellow city bus ahead left and four compact cars in queues, four adults crossing at zebra crossing in front of the stopped traffic. Dense urban facades and utility wires, realistic partial occlusions, no tiny distant crowd. View from inside a stationary car at normal dashboard height, a small dashboard edge at bottom. Realistic human anatomy, realistic vehicle wheels and coherent perspective. No accident, no montage, no captions, no bounding boxes, no watermark."
+    }
+  ]
+}
